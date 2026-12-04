@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LUNA</string>
+    <string name="home">Trang chủ</string>
+    <string name="calendar">Lịch</string>
+    <string name="journal">Nhật ký</string>
+    <string name="stats">Thống kê</string>
+    <string name="profile">Cá nhân</string>
+    <string name="disclaimer_title">Lưu ý quan trọng</string>
+    <string name="disclaimer_body">Phương pháp tính ngày dựa trên chu kỳ không phải là biện pháp tránh thai đáng tin cậy nếu sử dụng đơn độc. Chu kỳ không đều, thời điểm rụng trứng có thể thay đổi và tinh trùng có thể sống tới khoảng 5 ngày. Không có ngày nào được coi là an toàn tuyệt đối. Khuyến nghị sử dụng bao cao su hoặc biện pháp tránh thai đáng tin cậy khác nếu muốn tránh thai. Ứng dụng không thay thế tư vấn y tế chuyên nghiệp.</string>
+    <string name="medical_warning">Nếu bạn bị đau bụng dữ dội, ngất, chảy máu nhiều, sốt kèm đau vùng chậu hoặc nghi ngờ mang thai kèm triệu chứng bất thường, hãy đến cơ sở y tế ngay lập tức.</string>
+</resources>

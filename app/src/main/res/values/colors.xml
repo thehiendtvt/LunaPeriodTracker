@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lavender">#FFB39DDB</color>
+    <color name="lavender_dark">#FF7E57C2</color>
+    <color name="pastel_pink">#FFF8BBD0</color>
+    <color name="cream">#FFFFF8E7</color>
+    <color name="mint">#FFB2DFDB</color>
+    <color name="period_red">#FFE57373</color>
+    <color name="fertile_green">#FF81C784</color>
+    <color name="ovulation_purple">#FFBA68C8</color>
+    <color name="low_risk_blue">#FF64B5F6</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
